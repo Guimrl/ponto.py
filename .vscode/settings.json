@@ -4,5 +4,8 @@
   "python.formatting.provider": "black",
   "python.formatting.blackArgs": ["--line-length", "88"],
   "files.trimTrailingWhitespace": true,
-  "files.insertFinalNewline": true
+  "files.insertFinalNewline": true,
+  "terminal.integrated.env.windows": {
+    "PYTHONPYCACHEPREFIX": "${workspaceFolder}\\.pycache"
+  }
 }

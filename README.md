@@ -5,34 +5,42 @@ O projeto resolve um problema simples, a minha preguiça de calcular quantas hor
 
 ## Como usar
 
-<!-- criar o .env semelhante ao .env.example -->
-<!-- pip install -r requirements.txt -->
-1. Instale as dependencias do projeto:
+1. Instale as dependências do projeto:
 
    ```bash
    pip install -r requirements.txt
    ```
 
-2. Execute o script:
+2. (Só para a busca automática no EasyMOB) copie o `.env.example` para `.env` e preencha o código da empresa:
+
+   ```
+   empresa=SEU_CODIGO
+   ```
+
+   A busca automática também precisa do Google Chrome instalado.
+
+3. Execute o script:
 
    ```bash
    python ponto.py
    ```
 
-3. Cole os registros de ponto quando solicitado:
+## Opções do menu
 
-   ```
-   Insira os dados do ponto aqui:
-   ex: hh:mm:ss hh:mm:ss
-   > 08:00:00 12:00:00 13:00:00 17:30:00
-   ```
+1. **Calcular horas trabalhadas**: cole os pontos do dia e veja o total trabalhado.
+2. **Buscar horas trabalhadas automaticamente**: entra no EasyMOB e lista os pontos de hoje.
+3. **Sugerir horário de saída**: informa os pontos já batidos e calcula a que horas sair para cumprir a meta. Se der Enter sem digitar a meta, usa 08:24.
 
-## Requisitos
+Exemplo:
 
-- Python 3.x
+```
+Insira os dados do ponto aqui:
+> 08:00 12:00 13:15 17:39
+```
 
 ## Observações
 
-- Os horários devem estar no formato `hh:mm:ss`
-- Insira os horários em pares (entrada e saída)
-- Caso haja um horário sem par, será exibido `[Falta saída]`
+- Os horários podem estar em `h:mm`, `hh:mm` ou `hh:mm:ss`, e podem vir junto com datas (o texto copiado do sistema funciona).
+- Os pontos são lidos na ordem digitada, em pares (entrada e saída).
+- Se a saída for menor que a entrada, o período é considerado como passando da meia-noite.
+- Se sobrar um ponto sem saída, o total mostra também o tempo contando até agora.
