@@ -28,7 +28,7 @@ O projeto resolve um problema simples, a minha preguiça de calcular quantas hor
 ## Opções do menu
 
 1. **Calcular horas trabalhadas**: cole os pontos do dia e veja o total trabalhado.
-2. **Buscar horas trabalhadas automaticamente**: entra no EasyMOB e lista os pontos de hoje.
+2. **Automação EasyMOB**: entra no EasyMOB e lista os pontos de hoje.
 3. **Sugerir horário de saída**: informa os pontos já batidos e calcula a que horas sair para cumprir a meta. Se der Enter sem digitar a meta, usa 08:24.
 
 Exemplo:

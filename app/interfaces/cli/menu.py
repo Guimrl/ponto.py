@@ -12,7 +12,7 @@ def run_menu(
         print("===============================================\n")
 
         print("  1. Calcular horas trabalhadas")
-        print("  2. Buscar horas trabalhadas automaticamente")
+        print("  2. Automação EasyMOB")
         print("  3. Sugerir horário de saída")
         print("")
         print("  9. AJuda")
